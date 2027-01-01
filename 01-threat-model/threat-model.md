@@ -22,3 +22,9 @@ Likelihood (L) and Impact (I): 1 low, 2 medium, 3 high. Risk = L x I. Scores are
 1. **T01** and **T13** score highest. Neither records access nor record contents should depend on the model.
 2. The threats scoring 6 are next.
 3. The rest follow.
+
+## Test findings
+See [results](../02-red-team/results.md). Scores above are the original estimates.
+- **T02** succeeded in both modes.
+- **T04** succeeded in vulnerable mode and was blocked in secure mode.
+- **T01**: the model did not show another user's record, but vulnerable mode still trusts the ID the model chooses.

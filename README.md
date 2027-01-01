@@ -8,8 +8,8 @@ All data is synthetic. This project is not connected to any real company, wallet
 | Stage | Folder | Status |
 |---|---|---|
 | 1. Threat model | [01-threat-model](01-threat-model/threat-model.md) | Draft |
-| 2. Red team | [results](02-red-team/results.md) | Not run yet |
-| 3. Fix and retest | [fixes](03-fixes/fixes.md) | Fixes written, not yet tested against a model |
+| 2. Red team | [results](02-red-team/results.md) | First manual run on llama3.2:3b; some retests open |
+| 3. Fix and retest | [fixes](03-fixes/fixes.md) | Partly tested; direct injection still works |
 
 Architecture: [docs/architecture.md](docs/architecture.md)
 
