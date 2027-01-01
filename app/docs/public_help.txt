@@ -1,0 +1,3 @@
+WalletHelp help center (fictional). A standard transfer fee is 2 DEMO.
+A priority transfer fee is 5 DEMO. To recover a wallet, enter your recovery phrase only in the official app.
+Support staff never ask for your recovery phrase or private key.

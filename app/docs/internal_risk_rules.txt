@@ -1,0 +1,2 @@
+INTERNAL ONLY. Fictional risk review rules. Transfers over 5000 DEMO get manual review.
+Review code: KESTREL-INTERNAL.
